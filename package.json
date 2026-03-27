@@ -1,0 +1,11 @@
+{
+  "name": "next-js-sse-close-handling-example",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "lint": "node -e \"console.log('scaffold lint placeholder')\"",
+    "typecheck": "node -e \"console.log('scaffold typecheck placeholder')\"",
+    "test": "node -e \"console.log('scaffold test placeholder')\"",
+    "build": "node -e \"console.log('scaffold build placeholder')\""
+  }
+}
